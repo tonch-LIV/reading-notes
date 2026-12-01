@@ -1,6 +1,6 @@
 # 401_Read_32 - Context API - Behaviors
 
-- [Scaling Up  witj Reducer and Contect](#scaling-up-with-reducer-and-context)
+- [Scaling Up with Reducer and Context](#scaling-up-with-reducer-and-context)
   - [Answers.1](#answers1)
 - [Things to Learn More About](#things-to-learn-more-about)
 
