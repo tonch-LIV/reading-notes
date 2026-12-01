@@ -1,4 +1,4 @@
-# 401_Read_30 - Context API - Behaviors
+# 401_Read_32 - Context API - Behaviors
 
 - [Scaling Up  witj Reducer and Contect](#scaling-up-with-reducer-and-context)
   - [Answers.1](#answers1)
@@ -31,4 +31,3 @@ Together the `useReducer` and `useContext` hooks work together to make managing 
 
 - `dispatch()` and `useReducer`: sending an action to reducer and managing state and how it changes.
 - `createContext()` and `useContext`: sharing information and allowing descendants to access context.
-- 
